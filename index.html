@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tell us about your software project and the services you need.">
+  <title>Project Inquiry | Software Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Project inquiry home"><span class="brand-mark">S</span><span>SOFTWARE<span class="brand-light"> SERVICES</span></span></a>
+    <span class="secure-note"><span class="dot"></span> Project inquiry form</span>
+  </header>
+
+  <main class="shell">
+    <section class="intro">
+      <div class="eyebrow"><span></span> LET'S BUILD SOMETHING BETTER</div>
+      <h1>Tell us what you<br><span>have in mind.</span></h1>
+      <p class="intro-copy">Share a few details about your project or software needs. The more we understand, the better we can recommend the right solution.</p>
+      <div class="intro-meta"><span class="meta-icon">✳</span> Usually takes 3–5 minutes</div>
+    </section>
+
+    <form id="inquiryForm" class="form-card">
+      <div class="form-heading">
+        <div><div class="step-label">PROJECT BRIEF <span>01 / 03</span></div><h2>Let's get to know your project</h2></div>
+        <div class="required-note"><b>*</b> Required fields</div>
+      </div>
+
+      <section class="form-section">
+        <div class="section-title"><span class="section-number">01</span><div><h3>What can we help you with?</h3><p>Select all services that apply.</p></div></div>
+        <div class="service-grid">
+          <label class="service-option"><input type="checkbox" name="services" value="Website development"><span class="service-icon">⌘</span><span class="service-name">Website development</span><span class="service-desc">Business sites, e-commerce, landing pages</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Software / application development"><span class="service-icon">▣</span><span class="service-name">Software development</span><span class="service-desc">Custom systems, desktop and web apps</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Mobile application development"><span class="service-icon">▯</span><span class="service-name">Mobile application</span><span class="service-desc">Android, iOS or cross-platform apps</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Software testing / QA"><span class="service-icon">◉</span><span class="service-name">Software testing / QA</span><span class="service-desc">Manual, functional, regression, automation</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Software licence / subscription"><span class="service-icon">▤</span><span class="service-name">Software licence</span><span class="service-desc">Licence sourcing, renewals, subscriptions</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Maintenance and technical support"><span class="service-icon">⚙</span><span class="service-name">Maintenance & support</span><span class="service-desc">Bug fixes, updates, troubleshooting</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="IT / cloud / infrastructure"><span class="service-icon">☁</span><span class="service-name">IT, cloud & infrastructure</span><span class="service-desc">Cloud, networking, setup and migration</span><span class="checkmark">✓</span></label>
+          <label class="service-option"><input type="checkbox" name="services" value="Other / consultation"><span class="service-icon">✳</span><span class="service-name">Other / consultation</span><span class="service-desc">Something else? Tell us what you need</span><span class="checkmark">✓</span></label>
+        </div>
+        <p class="field-error" id="serviceError">Please select at least one service.</p>
+      </section>
+
+      <section class="form-section">
+        <div class="section-title"><span class="section-number">02</span><div><h3>Project details</h3><p>Help us understand the scope and expectations.</p></div></div>
+        <div class="field full"><label for="projectTitle">Project or product name <span class="optional">Optional</span></label><input id="projectTitle" name="projectTitle" placeholder="e.g. Company website redesign"></div>
+        <div class="field full"><label for="description">Describe what you need <b>*</b></label><textarea id="description" name="description" rows="5" required placeholder="What are you trying to achieve? What should the software or service do? Include any features, issues, or requirements you already have in mind."></textarea><small>Don't worry if the idea isn't fully defined yet.</small></div>
+        <div class="field-grid">
+          <div class="field"><label for="platform">Platform / environment</label><select id="platform" name="platform"><option value="">Select if applicable</option><option>Website / Web application</option><option>Windows / Desktop</option><option>Android</option><option>iOS</option><option>Multiple platforms</option><option>Not sure / Need advice</option></select></div>
+          <div class="field"><label for="stage">Current project stage</label><select id="stage" name="stage"><option value="">Select an option</option><option>Just an idea</option><option>Planning / requirements</option><option>Already in development</option><option>Existing product needs improvement</option><option>Completed product needs testing</option><option>Live product needs support</option></select></div>
+        </div>
+        <div id="testingFields" class="conditional-panel" hidden>
+          <div class="conditional-title">A little more about your testing needs</div>
+          <div class="field-grid">
+            <div class="field"><label for="testingType">Type of testing</label><select id="testingType" name="testingType"><option value="">Choose if known</option><option>Functional testing</option><option>Regression testing</option><option>Usability testing</option><option>Compatibility testing</option><option>Performance testing</option><option>Security testing</option><option>Automation testing</option><option>Not sure / Please advise</option></select></div>
+            <div class="field"><label for="testTarget">What needs testing?</label><input id="testTarget" name="testTarget" placeholder="Website URL, app, platform or system"></div>
+          </div>
+        </div>
+        <div class="field-grid">
+          <div class="field"><label for="budget">Estimated budget</label><select id="budget" name="budget"><option value="">Prefer not to say</option><option>Under $250</option><option>$250 – $500</option><option>$500 – $1,000</option><option>$1,000 – $3,000</option><option>$3,000+</option><option>To be discussed</option></select></div>
+          <div class="field"><label for="timeline">When do you need it?</label><select id="timeline" name="timeline"><option value="">Flexible / Not sure</option><option>As soon as possible</option><option>Within 1–2 weeks</option><option>Within 1 month</option><option>Within 1–3 months</option><option>More than 3 months</option></select></div>
+        </div>
+        <div class="field full"><label for="reference">Reference links or existing materials <span class="optional">Optional</span></label><input id="reference" name="reference" placeholder="Website link, GitHub repository, document link, etc."></div>
+      </section>
+
+      <section class="form-section last-section">
+        <div class="section-title"><span class="section-number">03</span><div><h3>How can we reach you?</h3><p>We'll use these details to follow up on your request.</p></div></div>
+        <div class="field-grid">
+          <div class="field"><label for="name">Your name <b>*</b></label><input id="name" name="name" autocomplete="name" required placeholder="Full name"></div>
+          <div class="field"><label for="company">Company / organisation <span class="optional">Optional</span></label><input id="company" name="company" placeholder="Company name"></div>
+          <div class="field"><label for="email">Email address <b>*</b></label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="phone">Phone / WhatsApp <span class="optional">Optional</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+230 ..."></div>
+        </div>
+        <div class="field full"><label for="contactMethod">Preferred contact method</label><select id="contactMethod" name="contactMethod"><option>Email</option><option>Phone call</option><option>WhatsApp</option><option>Any of the above</option></select></div>
+        <label class="consent"><input type="checkbox" id="consent" required><span>I agree to be contacted about this project inquiry. <b>*</b></span></label>
+      </section>
+
+      <div class="submit-area">
+        <div class="privacy-note"><span>🔒</span><span>Your information will only be used to respond to this inquiry.</span></div>
+        <button type="submit">Submit project inquiry <span>→</span></button>
+        <p class="submit-hint">Your email application will open with your completed inquiry ready to send.</p>
+        <div class="success-message" id="successMessage" role="status" hidden>Inquiry prepared. Please send the email that opened to complete your submission.</div>
+      </div>
+    </form>
+    <footer><span>© <span id="year"></span> Software Services</span><span>Thoughtful solutions. Built around your needs.</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
