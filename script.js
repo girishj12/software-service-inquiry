@@ -26,7 +26,6 @@ form.addEventListener("submit", async (event) => {
     return;
   }
   serviceError.classList.remove("visible");
-
   if (!form.reportValidity()) return;
 
   const data = new FormData(form);
@@ -69,9 +68,16 @@ form.addEventListener("submit", async (event) => {
       body: JSON.stringify(submission)
     });
 
-    const result = await response.json();
+    const responseText = await response.text();
+    let result;
+    try {
+      result = JSON.parse(responseText);
+    } catch {
+      throw new Error(`The form service returned an unexpected response (HTTP ${response.status}).`);
+    }
+
     if (!response.ok || result.success !== "true" && result.success !== true) {
-      throw new Error(result.message || "The form service could not accept the inquiry.");
+      throw new Error(result.message || `The form service rejected the inquiry (HTTP ${response.status}).`);
     }
 
     statusMessage.textContent = "Thank you! Your inquiry has been submitted successfully. Girish will receive your request by email.";
@@ -81,7 +87,10 @@ form.addEventListener("submit", async (event) => {
     updateConditionalFields();
   } catch (error) {
     console.error("Inquiry submission failed:", error);
-    statusMessage.textContent = "Sorry, your inquiry could not be sent. Please try again or email girishjagroop@gmail.com directly.";
+    const detail = error instanceof TypeError
+      ? "A network or browser security error prevented the request. Please try again or contact Girish directly."
+      : error.message;
+    statusMessage.textContent = `Your inquiry was not sent: ${detail} If this is your first submission, check girishjagroop@gmail.com (including Spam) for FormSubmit's activation email.`;
     statusMessage.style.background = "#fff3f1";
     statusMessage.style.color = "#b4473f";
   } finally {
