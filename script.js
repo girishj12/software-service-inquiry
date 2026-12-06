@@ -1,5 +1,5 @@
-// Change this to the email address where you want to receive customer inquiries.
-const RECEIVER_EMAIL = "YOUR_EMAIL@example.com";
+// Customer inquiries are addressed directly to Girish Jagroop.
+const RECEIVER_EMAIL = "girishjagroop@gmail.com";
 
 const form = document.getElementById("inquiryForm");
 const serviceBoxes = [...document.querySelectorAll('input[name="services"]')];
@@ -24,7 +24,7 @@ form.addEventListener("submit", (event) => {
   }
   serviceError.classList.remove("visible");
   if (RECEIVER_EMAIL === "YOUR_EMAIL@example.com") {
-    alert("Before using this form, open script.js and replace YOUR_EMAIL@example.com with your email address.");
+    alert("The inquiry form is temporarily unavailable. Please email girishjagroop@gmail.com directly.");
     return;
   }
 
