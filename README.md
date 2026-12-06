@@ -1,28 +1,26 @@
-# Software Services – Project Inquiry Form
+# Girish Jagroop | Software & IT
 
-A responsive, static customer inquiry form designed for GitHub Pages.
+A responsive project inquiry website for **Girish Jagroop**, covering software development and practical IT services.
 
-## Included
-- Multi-select service categories (website, software, mobile app, QA/testing, licences, support, IT/cloud and other)
-- Project description, platform, project stage, budget, timeline and reference links
-- Conditional testing questions when Software testing / QA is selected
-- Customer contact details and consent checkbox
-- Responsive layout for phones and desktops
+## Services
+- Website and web application development
+- Custom software and application development
+- Mobile application development
+- Software testing and quality assurance
+- Software licence and subscription guidance
+- Maintenance, troubleshooting and technical support
+- IT, cloud, networking and infrastructure assistance
+- Technical consultation
 
-## Configure the recipient email
-1. Open `script.js`.
-2. Replace `YOUR_EMAIL@example.com` with the email address where you want to receive inquiries.
-3. Commit the change to GitHub.
+## Contact
+**Email:** girishjagroop@gmail.com
 
-**How submissions work:** this static version prepares an email using the customer's default email application (`mailto:`). The customer must press Send in that email app. GitHub Pages does not process or store form submissions by itself. For automatic online submissions without opening an email app, connect a form backend such as Formspree or a custom API.
+## How the inquiry form works
+The site is a static website. When a visitor submits the form, it prepares an email addressed to the contact email above using the visitor's default email application. The visitor must press **Send** in that application. GitHub Pages does not store or process submissions, and the website does not claim that a form has been delivered automatically.
 
-## Publish on GitHub Pages
-1. Create a new public GitHub repository, for example `software-service-inquiry`.
-2. Upload `index.html`, `style.css`, `script.js`, and this README to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Select branch **main** and folder **/(root)**, then Save.
-6. Wait for GitHub Pages to deploy. Your website URL will be:
-   `https://YOUR-GITHUB-USERNAME.github.io/software-service-inquiry/`
+## Publish with GitHub Pages
+The site files are in the repository root. In GitHub, open **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, then save. GitHub Pages will publish the static site at:
 
-No build tools or dependencies are required.
+https://girishj12.github.io/software-service-inquiry/
+
+A deployment can take several minutes after Pages is enabled or a new commit is pushed.
