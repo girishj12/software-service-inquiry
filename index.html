@@ -26,6 +26,7 @@
     </section>
 
     <form id="inquiryForm" class="form-card">
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
       <div class="form-heading">
         <div><div class="step-label">PROJECT BRIEF <span>01 / 03</span></div><h2>Tell me about your project</h2></div>
         <div class="required-note"><b>*</b> Required fields</div>
@@ -83,8 +84,8 @@
       <div class="submit-area">
         <div class="privacy-note"><span>🔒</span><span>Your details are used only to review and respond to your inquiry.</span></div>
         <button type="submit">Send project inquiry <span>→</span></button>
-        <p class="submit-hint">Your email app will open with the inquiry details ready for you to send.</p>
-        <div class="success-message" id="successMessage" role="status" hidden>Your inquiry is ready. Please press Send in your email app to submit it.</div>
+        <p class="submit-hint">Your inquiry will be sent securely through our form service. You will see a confirmation here.</p>
+        <div class="success-message" id="successMessage" role="status" aria-live="polite" hidden></div>
       </div>
     </form>
     <footer><span>© <span id="year"></span> Girish Jagroop</span><span><a href="mailto:girishjagroop@gmail.com">girishjagroop@gmail.com</a> · Software &amp; IT solutions</span></footer>
