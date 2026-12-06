@@ -23,11 +23,6 @@ form.addEventListener("submit", (event) => {
     return;
   }
   serviceError.classList.remove("visible");
-  if (RECEIVER_EMAIL === "YOUR_EMAIL@example.com") {
-    alert("The inquiry form is temporarily unavailable. Please email girishjagroop@gmail.com directly.");
-    return;
-  }
-
   const data = new FormData(form);
   const lines = [
     "NEW SOFTWARE SERVICE INQUIRY",
